@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Teste de Audição Online — Audisonic</title>
+  <meta name="description" content="Teste de audição online (triagem). Use fones de ouvido em local silencioso. Não substitui avaliação com fonoaudiólogo." />
+  <style>
+    :root{
+      --brand:#D80027; /* vermelho Audisonic */
+      --brand-dark:#b1001f;
+      --ink:#0f172a;
+      --muted:#64748b;
+      --bg:#fff;
+      --card:#f8fafc;
+      --ok:#16a34a;
+      --warn:#eab308;
+      --error:#dc2626;
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;background:var(--bg);color:var(--ink)}
+    a{color:var(--brand);text-decoration:none}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;z-index:10;background:#ffffffcc;backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid #e2e8f0}
+    header .bar{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 24px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800}
+    .logo .mark{width:36px;height:36px;border-radius:50%;background:var(--brand);display:grid;place-items:center;color:#fff;font-weight:900}
+    .cta{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:var(--brand);color:#fff;border:0;cursor:pointer;font-weight:700}
+    .cta:hover{background:var(--brand-dark)}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:28px 24px 8px}
+    .hero .card{background:var(--card);border:1px solid #e2e8f0;border-radius:var(--radius);padding:20px}
+    .badge{display:inline-block;font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;background:#fee2e2;color:#991b1b;letter-spacing:.02em}
+    h1{margin:.2em 0 .4em;font-size:34px;line-height:1.15}
+    .muted{color:var(--muted)}
+    .list{margin:12px 0 0;padding-left:18px}
+    .stepper{display:grid;gap:18px;margin-top:18px}
+    .step{background:var(--card);border:1px solid #e2e8f0;border-radius:var(--radius);padding:20px}
+    .step h2{margin:0 0 10px;font-size:22px}
+    .controls{display:flex;flex-wrap:wrap;gap:10px}
+    .btn{padding:10px 14px;border-radius:12px;border:1px solid #cbd5e1;background:#fff;cursor:pointer;font-weight:700}
+    .btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+    .btn.primary:hover{background:var(--brand-dark)}
+    .btn.ghost{background:#fff}
+    .btn:disabled{opacity:.5;cursor:not-allowed}
+    .kbd{display:inline-flex;align-items:center;justify-content:center;border:1px solid #cbd5e1;border-bottom-width:2px;border-radius:8px;padding:3px 8px;font-weight:700;background:#fff}
+    .progress{height:10px;background:#e2e8f0;border-radius:999px;overflow:hidden}
+    .progress > i{display:block;height:100%;width:0;background:var(--brand);transition:width .4s ease}
+    .result{display:grid;gap:10px}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;font-weight:700}
+    .pill.ok{background:#dcfce7;color:#166534}
+    .pill.warn{background:#fef9c3;color:#854d0e}
+    .pill.error{background:#fee2e2;color:#991b1b}
+    .card{background:var(--card);border:1px solid #e2e8f0;border-radius:var(--radius);padding:16px}
+    footer{margin:48px 0 24px;color:var(--muted)}
+    .consent{position:fixed;inset:auto 12px 12px 12px;display:grid;gap:12px;background:#0b1220;color:#e5e7eb;border:1px solid #334155;border-radius:16px;padding:16px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+    .consent .row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .consent .actions{display:flex;gap:10px}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <!-- Resto do HTML do protótipo aqui -->
+</body>
+</html>
